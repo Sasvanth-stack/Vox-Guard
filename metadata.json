@@ -1,0 +1,7 @@
+{
+  "name": "VoxGuard: AI Voice Detector",
+  "description": "A high-precision forensic tool to detect AI-generated voices and deepfakes across multiple languages using advanced audio analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
